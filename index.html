@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi Cuaca Sederhana</title>
+    <link rel="shortcut icon" href="img/Screenshot from 2025-10-02 20-49-53.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Cek Cuaca Kota</h1>
+        
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Masukkan Nama Kota">
+            <button id="search-button">Cari</button>
+        </div>
+
+        <div id="weather-result" class="weather-card">
+            <p id="city-name"></p>
+            <h2 id="temperature"></h2>
+            <p id="description"></p>
+            <p id="humidity"></p>
+            <p id="wind-speed"></p>
+        </div>
+
+        <p id="error-message" class="error"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
